@@ -5,7 +5,9 @@ export default function Home() {
   return (
     <main className="home">
       <h1>Discover Delicious Recipes 🍽️</h1>
-      <p>Find your next favourite meal with NextBites.</p>
+      <p>Explore delicious recipes from around the world.
+        Find your next favorite dish and learn how to make it at home.
+      </p>
 
       <div className="recipe-grid">
         {recipes.map((recipe) => (
