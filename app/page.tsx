@@ -1,19 +1,14 @@
+
 import { recipes } from "./data/recipes";
-import RecipeCard from "./components/RecipeCard";
+import RecipeGrid from "./components/RecipeGrid";
 
 export default function Home() {
   return (
-    <main className="home">
-      <h1>Discover Delicious Recipes 🍽️</h1>
-      <p>Explore delicious recipes from around the world.
-        Find your next favorite dish and learn how to make it at home.
-      </p>
+    <main>
+      <h1>Welcome to NextBites!</h1>
+      <p>Discover delicious recipes from around the world.</p>
 
-      <div className="recipe-grid">
-        {recipes.map((recipe) => (
-          <RecipeCard key={recipe.id} recipe={recipe} />
-        ))}
-      </div>
+      <RecipeGrid recipes={recipes} />
     </main>
   );
 }
