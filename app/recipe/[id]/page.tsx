@@ -1,7 +1,14 @@
 
 import { Suspense } from "react";
-import { getRecipe } from "../../data/recipes";
+import { getRecipe, recipes } from "../../data/recipes";
 import { notFound } from "next/navigation";
+
+// Pre-build a page for every recipe.
+export function generateStaticParams() {
+  return recipes.map((recipe) => ({
+    id: String(recipe.id),
+  }));
+}
 
 async function RecipeContent({
   params,
@@ -53,3 +60,4 @@ export default function RecipeDetail({
     </Suspense>
   );
 }
+
