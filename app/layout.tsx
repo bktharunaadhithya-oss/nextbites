@@ -4,8 +4,8 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "NextBites",
-  description: "Discover delicious recipes with NextBites",
+  title: "NextBites | Discover Easy Recipes",
+description: "Explore recipes from around the world with ingredients, cooking times, and step-by-step instructions.",
 };
 
 export default function RootLayout({
